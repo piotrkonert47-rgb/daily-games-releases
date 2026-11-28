@@ -1,0 +1,43 @@
+# Daily Games
+
+A shared leaderboard for **Krillion**, **Farflung** and **Plain**. Play the daily puzzles inside the app, and your score is
+saved automatically when you press the game's Share button.
+
+## Install
+
+Go to the **[latest release](../../releases/latest)** and download the file for your computer:
+
+| Your computer | File |
+|---|---|
+| Mac with Apple chip (M1, M2, M3, M4…) | `Daily-Games-…-mac-arm64.dmg` |
+| Mac with Intel chip | `Daily-Games-…-mac-x64.dmg` |
+| Windows | `Daily-Games-…-windows-setup.exe` |
+
+Not sure which Mac you have?  → **About This Mac**. It says "Chip: Apple M…" or "Processor: Intel".
+
+### Mac
+
+1. Open the `.dmg` and drag **Daily Games** into **Applications**.
+2. Open it from Applications. macOS will say it can't verify the developer. That's expected: the app isn't paid-registered
+   with Apple. Click **Done** (not "Move to Trash").
+3. Open **System Settings → Privacy & Security**, scroll down, and click **Open Anyway** next to "Daily Games was blocked".
+   Confirm with your password.
+
+You only need to do this once.
+
+### Windows
+
+1. Run `Daily-Games-…-windows-setup.exe`.
+2. If Windows shows "Windows protected your PC", click **More info → Run anyway**. (The app isn't signed with a paid
+   certificate.)
+
+## Getting started
+
+1. **Create account**: pick a username; it's what your friends see on the leaderboard.
+2. **Join the group**: paste the invite code your friend sent you under *Join with invite code*.
+3. Click **Play today** on a game, play it, and press the game's **Share** button at the end. Your score appears on the
+   leaderboard.
+
+Played on your phone? Open *Played on your phone? Paste your result* in the app and paste the share text there.
+
+The app updates itself when it opens; occasionally it may ask you to download a new version from this page.
