@@ -35,9 +35,12 @@ You only need to do this once.
 
 1. **Create account**: pick a username; it's what your friends see on the leaderboard.
 2. **Join the group**: paste the invite code your friend sent you under *Join with invite code*.
-3. Click **Play today** on a game, play it, and press the game's **Share** button at the end. Your score appears on the
-   leaderboard.
+3. Click **Play today ↗**: the game opens in your normal browser (smoother than inside the app).
+4. When you finish, press the game's **Share** button. If a menu appears, choose **Copy**.
+5. Switch back to the Daily Games app: your score is saved automatically.
 
 Played on your phone? Open *Played on your phone? Paste your result* in the app and paste the share text there.
+
+The app only looks at your clipboard to spot game results; anything else you copy is ignored and never stored.
 
 The app updates itself when it opens; occasionally it may ask you to download a new version from this page.
