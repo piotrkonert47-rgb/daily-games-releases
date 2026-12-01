@@ -31,6 +31,17 @@ You only need to do this once.
 2. If Windows shows "Windows protected your PC", click **More info → Run anyway**. (The app isn't signed with a paid
    certificate.)
 
+## On your phone
+
+No download needed: open **https://daily-games-lb.vercel.app** and log in.
+
+- **iPhone (Safari):** Share button → **Add to Home Screen**.
+- **Android (Chrome):** ⋮ menu → **Add to Home screen** / **Install app**.
+
+To save a score on your phone: tap **Play today ↗**, play, press the game's **Share → Copy**, come back and tap
+**📋 Save copied result** (iPhone asks you to tap *Paste* once). On Android, once installed, you can instead pick
+**Share → Daily Games** in the game.
+
 ## Getting started
 
 1. **Create account**: pick a username; it's what your friends see on the leaderboard.
