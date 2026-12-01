@@ -1,6 +1,6 @@
 # Daily Games
 
-A shared leaderboard for **Krillion**, **Farflung** and **Plain**. Play the daily puzzles inside the app, and your score is
+A shared leaderboard for **Krillion**, **Plain**, **TopBinz** and **NOILLIRK**. Play the daily puzzles inside the app, and your score is
 saved automatically when you press the game's Share button.
 
 ## Install
